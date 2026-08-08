@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KoBiBud — remonty i wykończenia pod klucz | Śląsk</title>
+<meta name="description" content="Remonty mieszkań, domów i obiektów publicznych na Śląsku. Jedna ekipa od skucia po biały montaż, pisemna umowa, harmonogram i gwarancja na robociznę.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFFFFF;--surface:#F6F6F4;--line:#E4E3DF;--ink:#101418;--ink-soft:#4B5058;--muted:#8A8F96;--accent:#C24E10;--accent-text:#B84A10;--accent-dark:#C9530F;--accent-tint:#FDF2EB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:#FFFFFF;color:#4B5058;font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;font-family:Archivo,system-ui,sans-serif;color:#101418;letter-spacing:-0.025em;line-height:1.12;font-weight:700}
+p,ul,ol,figure{margin:0}
+ul{padding:0;list-style:none}
+a{color:#B84A10;text-decoration:none}
+a:hover{color:#C9530F}
+:focus-visible{outline:2px solid #B84A10;outline-offset:2px}
+img{display:block;max-width:100%}
+input,select,textarea,button{font:inherit;color:inherit}
+summary::-webkit-details-marker{display:none}
+summary{list-style:none;cursor:pointer}
+[data-reveal].armed{opacity:0;transform:translateY(12px);transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].armed.is-in{opacity:1;transform:none}
+.g12{display:grid;grid-template-columns:repeat(12,1fr);gap:48px}
+.only-m{display:none}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:40px}
+@media(max-width:1024px){.grid4{grid-template-columns:repeat(2,1fr);gap:32px}.grid3{grid-template-columns:repeat(2,1fr);gap:32px}}
+@media(max-width:900px){.g12{grid-template-columns:1fr;gap:32px}.g12>*{grid-column:1/-1!important;border-left:0!important;padding-left:0!important}.hide-m{display:none!important}.only-m{display:flex}.grid2{grid-template-columns:1fr;gap:32px}}
+@media(max-width:600px){.grid4,.grid3{grid-template-columns:1fr;gap:32px}}
+@media(max-width:900px){
+  html,body{overflow-x:clip;max-width:100%}
+  *{min-width:0}
+  header>div{padding:0 16px!important;gap:12px!important}
+  header img{height:36px!important}
+  button.only-m{display:flex!important;flex:0 0 44px}
+  section,footer{padding-left:20px!important;padding-right:20px!important}
+  .g12,.grid2,.grid3,.grid4{gap:28px!important}
+  #kontakt form{grid-template-columns:1fr!important}
+  [style*="grid-template-columns:180px 1fr"],[style*="grid-template-columns: 180px 1fr"]{grid-template-columns:1fr!important;gap:6px!important;padding:18px 0!important}
+  #proces ol{grid-template-columns:1fr!important;gap:24px!important}
+  #top{padding-top:calc(72px + 48px)!important;padding-bottom:56px!important}
+  #top>div:nth-of-type(1){background:linear-gradient(180deg,rgba(16,20,24,.72) 0%,rgba(16,20,24,.82) 100%)!important}
+  main{padding-bottom:88px}
+  [data-ba] input[type=range]{height:56px!important}
+}
+@media(max-width:600px){
+  body{font-size:16px}
+  h1{font-size:clamp(30px,8.5vw,40px)!important;max-width:100%!important}
+  h2{font-size:clamp(24px,6.5vw,32px)!important}
+  section{padding-left:20px!important;padding-right:20px!important}
+  summary{font-size:16px!important;gap:12px!important}
+}
+@keyframes heroIn{from{transform:scale(1.06)}to{transform:scale(1)}}
+[data-hero-img]{animation:heroIn 1600ms cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;transform:none!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"LocalBusiness","@id":"https://kobibud.pl/#firma","name":"KoBiBud","description":"Remonty i wykonczenia pod klucz na Slasku. Mieszkania, domy oraz obiekty publiczne i firmowe.","telephone":"[+48 000 000 000]","email":"[kontakt@kobibud.pl]","vatID":"[000-000-00-00]","priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"[ulica i numer]","addressLocality":"[miejscowosc]","postalCode":"[kod pocztowy]","addressCountry":"PL"},"areaServed":{"@type":"AdministrativeArea","name":"Slask"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"14:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"[4.9]","reviewCount":"[00]"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Ile potrwa remont?","acceptedAnswer":{"@type":"Answer","text":"Lazienka 5-7 m2: 10-14 dni roboczych. Mieszkanie 50-60 m2 pod klucz: 6-8 tygodni. Dom 140 m2: 3-4 miesiace. Termin zakonczenia wpisujemy do umowy."}},
+{"@type":"Question","name":"Czy dostane umowe?","acceptedAnswer":{"@type":"Answer","text":"Tak. Pisemna umowa z zakresem prac, kosztorysem, data rozpoczecia i zakonczenia oraz harmonogramem platnosci, podpisana przed wejsciem na budowe."}},
+{"@type":"Question","name":"Czy sprzatacie po sobie?","acceptedAnswer":{"@type":"Answer","text":"Stanowisko pracy porzadkujemy codziennie, gruz wywozimy na biezaco. Po zakonczeniu wykonujemy sprzatanie poremontowe."}},
+{"@type":"Question","name":"Czy da sie mieszkac w trakcie remontu?","acceptedAnswer":{"@type":"Answer","text":"Przy remoncie pojedynczego pomieszczenia tak. Dzielimy lokal folia i zabezpieczamy ciagi komunikacyjne. Przy remoncie calego mieszkania prace wydluzaja sie wtedy o okolo 20 procent."}},
+{"@type":"Question","name":"Kto kupuje materialy?","acceptedAnswer":{"@type":"Answer","text":"Do wyboru. Kupujemy materialy na nasze rabaty i rozliczamy fakturami zakupu albo kupuje je inwestor, a my przekazujemy liste z iloscia i terminem dostawy."}},
+{"@type":"Question","name":"Jak wyglada platnosc?","acceptedAnswer":{"@type":"Answer","text":"Platnosc etapami, po odbiorze kazdego etapu. Instytucje rozliczamy faktura z terminem [14] dni."}},
+{"@type":"Question","name":"Co obejmuje gwarancja?","acceptedAnswer":{"@type":"Answer","text":"[36] miesiecy na robocizne od daty protokolu odbioru. Zgloszenie telefonicznie lub mailem, ogledziny w ciagu 5 dni roboczych."}},
+{"@type":"Question","name":"Czy pracujecie w obiektach czynnych?","acceptedAnswer":{"@type":"Answer","text":"Tak. Etapami, poza godzinami pracy placowki, w weekendy i w wakacje. Harmonogram uzgadniamy z administratorem obiektu przed podpisaniem umowy."}}
+]}]}
+</script>
+<style>
+.x1:focus{left:16px !important}
+.x2:hover{background:#A03F0A !important;color:#fff !important}
+.x3:hover{background:#A03F0A !important;color:#fff !important}
+.x4:hover{border-color:#FFFFFF !important;color:#FFFFFF !important}
+.x5:hover{border-color:#101418 !important;color:inherit !important}
+.x6:hover{border-color:#101418 !important;color:inherit !important}
+.x7:hover{background:#A03F0A !important;color:#fff !important}
+.x8:hover{border-color:#101418 !important;color:#101418 !important}
+.x9:hover{background:#A03F0A !important}
+</style>
+</head>
+<body>
+
+
+<div style="background:#FFFFFF">
+
+<a href="#tresc" style="position:absolute;left:-9999px;top:8px;z-index:200;background:#C24E10;color:#fff;padding:12px 20px;font-weight:600;border-radius:4px" class="x1">Przejdź do treści</a>
+
+<header id="nav" style="position:fixed;top:0;left:0;right:0;z-index:100;height:72px;border-bottom:1px solid transparent;background:#FFFFFF;transition:background .18s,border-color .18s">
+  <div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#C24E10;transform-origin:0 50%;will-change:transform" data-progress></div>
+  <div style="max-width:1200px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <a href="#top" aria-label="KoBiBud — strona główna" style="display:flex;align-items:center">
+      <img loading="lazy" decoding="async" src="img/logo.png" alt="KoBiBud" style="height:52px;width:auto">
+    </a>
+    <nav class="hide-m" aria-label="Nawigacja główna" style="display:flex;gap:32px;align-items:center">
+      <a data-nav="o-nas" href="#o-nas" style="font-size:15px;font-weight:500;color:#4B5058;padding:4px 0;border-bottom:2px solid transparent">O nas</a>
+      <a data-nav="uslugi" href="#uslugi" style="font-size:15px;font-weight:500;color:#4B5058;padding:4px 0;border-bottom:2px solid transparent">Usługi</a>
+      <a data-nav="realizacje" href="#realizacje" style="font-size:15px;font-weight:500;color:#4B5058;padding:4px 0;border-bottom:2px solid transparent">Realizacje</a>
+      <a data-nav="instytucje" href="#instytucje" style="font-size:15px;font-weight:500;color:#4B5058;padding:4px 0;border-bottom:2px solid transparent">Dla instytucji</a>
+      <a data-nav="kontakt" href="#kontakt" style="font-size:15px;font-weight:500;color:#4B5058;padding:4px 0;border-bottom:2px solid transparent">Kontakt</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:12px">
+      <a class="x2 hide-m" href="tel:+48000000000" style="background:#C24E10;color:#fff;padding:11px 20px;border-radius:4px;font-size:15px;font-weight:600;transition:background .18s">[+48 000 000 000]</a>
+      <button class="only-m" type="button" aria-label="Otwórz menu" aria-expanded="false" data-menu-toggle style="background:none;border:1px solid #E4E3DF;border-radius:4px;width:44px;height:44px;flex-direction:column;justify-content:center;align-items:center;gap:5px;cursor:pointer">
+        <span style="display:block;width:18px;height:2px;background:#101418"></span>
+        <span style="display:block;width:18px;height:2px;background:#101418"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div id="menu" role="dialog" aria-label="Menu" aria-modal="true" style="position:fixed;inset:0;z-index:120;background:#FFFFFF;padding:24px;flex-direction:column;gap:20px;display:none">
+  <button type="button" data-menu-toggle aria-label="Zamknij menu" style="align-self:flex-end;background:none;border:1px solid #E4E3DF;border-radius:4px;width:44px;height:44px;font-size:24px;line-height:1;color:#101418;cursor:pointer">×</button>
+  <a href="#o-nas" data-menu-close style="font-family:Archivo,sans-serif;font-size:30px;font-weight:600;color:#101418;letter-spacing:-0.025em">O nas</a>
+  <a href="#uslugi" data-menu-close style="font-family:Archivo,sans-serif;font-size:30px;font-weight:600;color:#101418;letter-spacing:-0.025em">Usługi</a>
+  <a href="#realizacje" data-menu-close style="font-family:Archivo,sans-serif;font-size:30px;font-weight:600;color:#101418;letter-spacing:-0.025em">Realizacje</a>
+  <a href="#instytucje" data-menu-close style="font-family:Archivo,sans-serif;font-size:30px;font-weight:600;color:#101418;letter-spacing:-0.025em">Dla instytucji</a>
+  <a href="#kontakt" data-menu-close style="font-family:Archivo,sans-serif;font-size:30px;font-weight:600;color:#101418;letter-spacing:-0.025em">Kontakt</a>
+  <a href="mailto:kontakt@kobibud.pl" data-menu-close style="font-size:17px;color:#B84A10;margin-top:8px">[kontakt@kobibud.pl]</a>
+</div>
+
+<main id="tresc">
+
+<section id="top" data-parallax style="position:relative;overflow:hidden;padding:calc(72px + clamp(64px,8vw,120px)) 24px clamp(72px,8vw,120px)">
+  <img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1618832515490-e181c4794a45?auto=format&amp;fit=crop&amp;q=70&amp;w=2400" alt="Wnętrze mieszkania po wykończeniu pod klucz" style="position:absolute;inset:0;width:100%;height:112%;object-fit:cover;will-change:transform">
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,20,24,.74) 0%,rgba(16,20,24,.60) 55%,rgba(16,20,24,.34) 100%)"></div>
+  <div style="position:relative;max-width:1200px;margin:0 auto">
+    <div class="g12">
+      <div style="grid-column:1/8" data-reveal>
+        <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#F59A5F;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:24px">Śląsk · wykończenia pod klucz</p>
+        <h1 style="font-size:clamp(38px,5.5vw,68px);max-width:18ch;color:#FFFFFF">Budynki, domy, mieszkania. Remont? Wykończenie?</h1>
+        <p style="max-width:62ch;margin-top:28px;font-size:19px;color:#E4E3DF">Prowadzimy cały zakres wykończeniówki — od skucia po biały montaż. Nie koordynujesz podwykonawców i nie pilnujesz terminów.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:40px">
+          <a href="#kontakt" style="background:#C24E10;color:#fff;padding:16px 28px;border-radius:4px;font-weight:600;font-size:16px;transition:background .18s" class="x3">Umów bezpłatną wycenę</a>
+          <a href="#realizacje" style="border:1px solid rgba(255,255,255,.45);color:#FFFFFF;padding:16px 28px;border-radius:4px;font-weight:600;font-size:16px;transition:border-color .18s" class="x4">Zobacz realizacje</a>
+        </div>
+      </div>
+      <div style="grid-column:9/13;display:flex;flex-direction:column;justify-content:flex-end;gap:20px;border-left:1px solid rgba(255,255,255,.28);padding-left:32px" data-reveal data-delay="60">
+        <p style="font-size:15px;color:#C9CDD2;line-height:1.6">Mieszkania i domy jednorodzinne, a także, instytucje, urzędy i biura — również w obiektach czynnych.</p>
+        <a href="tel:+48000000000" style="font-family:Archivo,sans-serif;font-size:26px;font-weight:600;color:#FFFFFF;letter-spacing:-0.03em">[+48 000 000 000]</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-label="Liczby" style="border-top:1px solid #E4E3DF;border-bottom:1px solid #E4E3DF;padding:clamp(40px,5vw,56px) 24px">
+  <div style="max-width:1200px;margin:0 auto" class="grid4">
+    <div data-reveal><p data-count="12" style="font-family:Archivo,sans-serif;font-size:clamp(34px,4vw,48px);font-weight:700;color:#101418;letter-spacing:-0.03em;line-height:1">0</p><p style="font-size:14px;color:#8A8F96;margin-top:8px">lat na rynku</p></div>
+    <div data-reveal data-delay="60"><p data-count="400" data-suffix="+" style="font-family:Archivo,sans-serif;font-size:clamp(34px,4vw,48px);font-weight:700;color:#101418;letter-spacing:-0.03em;line-height:1">0</p><p style="font-size:14px;color:#8A8F96;margin-top:8px">zakończonych realizacji</p></div>
+    <div data-reveal data-delay="120"><p data-count="36" data-suffix=" mies." style="font-family:Archivo,sans-serif;font-size:clamp(34px,4vw,48px);font-weight:700;color:#101418;letter-spacing:-0.03em;line-height:1">0</p><p style="font-size:14px;color:#8A8F96;margin-top:8px">gwarancji na robociznę</p></div>
+    <div data-reveal data-delay="180"><p data-count="4.9" data-decimals="1" style="font-family:Archivo,sans-serif;font-size:clamp(34px,4vw,48px);font-weight:700;color:#101418;letter-spacing:-0.03em;line-height:1">0</p><p style="font-size:14px;color:#8A8F96;margin-top:8px">ocena Google</p></div>
+  </div>
+</section>
+
+<section aria-label="Wybierz ścieżkę" style="padding:clamp(72px,9vw,120px) 24px">
+  <div style="max-width:1200px;margin:0 auto" class="grid2">
+    <a href="#uslugi" data-reveal style="display:block;background:#F6F6F4;border:1px solid #E4E3DF;border-radius:8px;padding:clamp(32px,4vw,48px);color:inherit;transition:border-color .18s" class="x5">
+      <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600">Osoby prywatne</p>
+      <h2 style="font-size:clamp(28px,3.6vw,44px);margin-top:20px">Dom i mieszkanie</h2>
+      <p style="margin-top:16px;max-width:48ch">Remonty pod klucz, łazienki, wykończenia po deweloperze. Zdjęcia realizacji, termin i umowa przed rozpoczęciem prac.</p>
+      <p style="margin-top:24px;font-weight:600;color:#B84A10">Zobacz zakres usług →</p>
+    </a>
+    <a href="#instytucje" data-reveal data-delay="60" style="display:block;background:#F6F6F4;border:1px solid #E4E3DF;border-radius:8px;padding:clamp(32px,4vw,48px);color:inherit;transition:border-color .18s" class="x6">
+      <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600">Sektor publiczny i biznes</p>
+      <h2 style="font-size:clamp(28px,3.6vw,44px);margin-top:20px">Instytucje i firmy</h2>
+      <p style="margin-top:16px;max-width:48ch">Szkoły, urzędy, przychodnie, biura, klatki schodowe. Praca w obiektach czynnych, harmonogram, BHP, faktura z terminem.</p>
+      <p style="margin-top:24px;font-weight:600;color:#B84A10">Warunki realizacji →</p>
+    </a>
+  </div>
+</section>
+
+<section id="o-nas" style="padding:clamp(72px,9vw,120px) 24px">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="g12">
+      <div style="grid-column:1/6">
+        <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:20px">O nas</p>
+        <h2 style="font-size:clamp(28px,3.6vw,44px)">Firma rodzinna, trzecie pokolenie na budowie</h2>
+        <p style="margin-top:20px;max-width:62ch">Dziadek murował, ojciec prowadził ekipę wykończeniową, my prowadzimy firmę. Ten sam warsztat, inne narzędzia i pełna dokumentacja każdego etapu.</p>
+        <figure style="margin-top:36px"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:4/5;background:#F6F6F4"><img loading="lazy" decoding="async" data-parallax-img src="img/brygadzista.jpg" alt="Brygadzista w kasku i odzieży roboczej na budowie, z dokumentacją pod pachą" style="width:100%;height:112%;object-fit:cover;object-position:60% center;will-change:transform"></div><figcaption style="margin-top:12px;font-size:14px;color:#8A8F96">Brygadzista prowadzący realizacje i szkolenia młodszych wykonawców</figcaption></figure>
+      </div>
+      <div style="grid-column:7/13">
+        <ul style="border-top:1px solid #E4E3DF">
+          <li data-reveal style="display:grid;grid-template-columns:180px 1fr;gap:24px;padding:24px 0;border-bottom:1px solid #E4E3DF"><span style="font-family:Archivo,sans-serif;font-weight:600;color:#101418;font-size:16px">1978</span><span style="font-size:16px">Pierwsza ekipa murarska założona przez dziadka. Zaczynaliśmy od stanów surowych i kominów.</span></li>
+          <li data-reveal data-delay="60" style="display:grid;grid-template-columns:180px 1fr;gap:24px;padding:24px 0;border-bottom:1px solid #E4E3DF"><span style="font-family:Archivo,sans-serif;font-weight:600;color:#101418;font-size:16px">2004</span><span style="font-size:16px">Drugie pokolenie przejmuje firmę i przenosi ciężar na wykończenia wnętrz oraz obiekty użyteczności publicznej.</span></li>
+          <li data-reveal data-delay="120" style="display:grid;grid-template-columns:180px 1fr;gap:24px;padding:24px 0;border-bottom:1px solid #E4E3DF"><span style="font-family:Archivo,sans-serif;font-weight:600;color:#101418;font-size:16px">Dziś</span><span style="font-size:16px">Stała ekipa, dwóch inżynierów budownictwa w zarządzie i kierownik z uprawnieniami wykonawczymi przy każdej większej realizacji.</span></li>
+        </ul>
+        <div class="grid2" style="margin-top:48px;gap:40px">
+          <div data-reveal style="border-top:2px solid #101418;padding-top:20px"><h3 style="font-size:20px">Inżynierowie, nie tylko wykonawcy</h3><p style="font-size:16px;margin-top:10px">Kosztorys i harmonogram przygotowuje inżynier budownictwa. Dzięki temu wycena trzyma się zakresu, a etapy nie zachodzą na siebie na budowie.</p></div>
+          <div data-reveal data-delay="60" style="border-top:2px solid #101418;padding-top:20px"><h3 style="font-size:20px">Stała ekipa, nie zbieranina</h3><p style="font-size:16px;margin-top:10px">Pracujemy z tymi samymi ludźmi od lat. Brygadzista prowadzi też szkolenia zawodowe dla młodszych wykonawców.</p></div>
+          <div data-reveal data-delay="120" style="border-top:2px solid #101418;padding-top:20px"><h3 style="font-size:20px">Dokumentacja każdego etapu</h3><p style="font-size:16px;margin-top:10px">Zdjęcia przed zakryciem instalacji, protokoły odbiorów częściowych, karta gwarancyjna po zakończeniu.</p></div>
+          <div data-reveal data-delay="180" style="border-top:2px solid #101418;padding-top:20px"><h3 style="font-size:20px">Własny sprzęt i zaplecze</h3><p style="font-size:16px;margin-top:10px">Tynkarki, szlifierki z odciągiem, piła do formatów wielkoformatowych. Nie czekamy na wynajem między etapami.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="uslugi" style="background:#F6F6F4;border-top:1px solid #E4E3DF;border-bottom:1px solid #E4E3DF;padding:clamp(72px,9vw,120px) 24px">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="g12" style="margin-bottom:clamp(40px,5vw,64px)">
+      <div style="grid-column:1/6">
+        <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:20px">Usługi</p>
+        <h2 style="font-size:clamp(28px,3.6vw,44px)">Osiem filarów, jedna ekipa</h2>
+      </div>
+      <div style="grid-column:7/12;display:flex;align-items:flex-end">
+        <p style="max-width:62ch">Prowadzimy remont od pierwszego skucia do białego montażu. Poniżej zakres, w którym pracujemy najczęściej.</p>
+      </div>
+    </div>
+    <div class="grid4">
+      <article data-reveal><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:4/5;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1649083048770-82e8ffd80431?auto=format&fit=crop&q=62&w=760" alt="Mieszkanie w trakcie remontu pod klucz" style="width:100%;height:108%;object-fit:cover;will-change:transform"></div><h3 style="font-size:20px;margin-top:20px">Remonty i wykończenia pod klucz</h3><p style="font-size:15px;margin-top:8px">Cały lokal, jeden harmonogram i jeden odbiór końcowy.</p></article>
+      <article data-reveal data-delay="60"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:4/5;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=62&w=760" alt="Łazienka wykończona od stanu surowego" style="width:100%;height:108%;object-fit:cover;will-change:transform"></div><h3 style="font-size:20px;margin-top:20px">Łazienki od stanu surowego</h3><p style="font-size:15px;margin-top:8px">Przygotowanie i zabudowa pod instalacje, płytki, biały montaż.</p></article>
+      <article data-reveal data-delay="120"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:4/5;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&q=62&w=760" alt="Ściany po gładziach przygotowane do malowania" style="width:100%;height:108%;object-fit:cover;will-change:transform"></div><h3 style="font-size:20px;margin-top:20px">Gładzie, malowanie, tapetowanie</h3><p style="font-size:15px;margin-top:8px">Ściany pod światło, farby i tapety zgodnie z projektem.</p></article>
+      <article data-reveal data-delay="180"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:4/5;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1731871688430-a3e509d9227e?auto=format&fit=crop&q=62&w=760" alt="Sufit podwieszany z płyt gipsowo-kartonowych" style="width:100%;height:108%;object-fit:cover;will-change:transform"></div><h3 style="font-size:20px;margin-top:20px">Zabudowy i sufity z płyt GK</h3><p style="font-size:15px;margin-top:8px">Ścianki działowe, sufity podwieszane, wnęki i zabudowy techniczne.</p></article>
+      <article data-reveal><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:4/5;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1638799869566-b17fa794c4de?auto=format&fit=crop&q=62&w=760" alt="Płytki wielkoformatowe ułożone na ścianie" style="width:100%;height:108%;object-fit:cover;will-change:transform"></div><h3 style="font-size:20px;margin-top:20px">Glazura i płytki wielkoformatowe</h3><p style="font-size:15px;margin-top:8px">Formaty do 120×280 cm, cięcie na miejscu, fugowanie.</p></article>
+      <article data-reveal data-delay="60"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:4/5;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1584622781564-1d987f7333c1?auto=format&fit=crop&q=62&w=760" alt="Wylewka i podłoga w trakcie układania" style="width:100%;height:108%;object-fit:cover;will-change:transform"></div><h3 style="font-size:20px;margin-top:20px">Podłogi i wylewki</h3><p style="font-size:15px;margin-top:8px">Wylewki, panele, deska warstwowa, vinyl, listwy przypodłogowe.</p></article>
+      <article data-reveal data-delay="120"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:4/5;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1613545325278-f24b0cae1224?auto=format&fit=crop&q=62&w=760" alt="Tynkowanie ściany i prace murarskie" style="width:100%;height:108%;object-fit:cover;will-change:transform"></div><h3 style="font-size:20px;margin-top:20px">Tynki i prace murarskie</h3><p style="font-size:15px;margin-top:8px">Tynki maszynowe, przemurowania, nadproża, nowe otwory.</p></article>
+      <article data-reveal data-delay="180"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:4/5;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1560185009-dddeb820c7b7?auto=format&fit=crop&q=62&w=760" alt="Elewacja budynku po dociepleniu" style="width:100%;height:108%;object-fit:cover;will-change:transform"></div><h3 style="font-size:20px;margin-top:20px">Docieplenia, elewacje, tarasy</h3><p style="font-size:15px;margin-top:8px">Styropian i wełna, tynki elewacyjne, tarasy i balkony.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="zakres" style="padding:clamp(72px,9vw,120px) 24px">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="g12" style="margin-bottom:clamp(32px,4vw,48px)">
+      <div style="grid-column:1/6">
+        <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:20px">Pełny zakres prac</p>
+        <h2 style="font-size:clamp(28px,3.6vw,44px)">20 kategorii, które wykonujemy własną ekipą</h2>
+      </div>
+      <div style="grid-column:7/12;display:flex;align-items:flex-end"><p style="max-width:62ch">Spis pozycji, które wchodzą do kosztorysu. Rozwiń kategorię, żeby zobaczyć szczegóły.</p></div>
+    </div>
+    <div style="border-top:1px solid #E4E3DF">
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>01 — Prace rozbiórkowe i demontaże</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Skuwanie płytek i tynków, demontaż podłóg, ścianek działowych, starej stolarki i armatury. Wywóz gruzu i utylizacja.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>02 — Ścianki działowe i przemurowania</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Nowe ściany z bloczków i cegły, zamurowania, nadproża, poszerzanie otworów drzwiowych.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>03 — Zabudowy z płyt gipsowo-kartonowych</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Ścianki na stelażu, sufity podwieszane, obudowy pionów, wnęki, płyty wodoodporne i ogniochronne.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>04 — Tynki wewnętrzne</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Tynki gipsowe maszynowe i cementowo-wapienne, narożniki, uzupełnienia po bruzdach.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>05 — Gładzie i przygotowanie ścian</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Gładzie gipsowe szlifowane pod światło, gruntowanie, naprawa pęknięć, siatkowanie.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>06 — Malowanie i tapetowanie</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Farby lateksowe i ceramiczne, kolory z mieszalnika, tapety papierowe, winylowe i fototapety.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>07 — Tynki dekoracyjne i mikrocement</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Tynki strukturalne, beton architektoniczny, mikrocement na ścianach i posadzkach.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>08 — Wylewki i przygotowanie podłoży</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Jastrychy cementowe i anhydrytowe, wylewki samopoziomujące, izolacje przeciwwilgociowe i akustyczne.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>09 — Podłogi drewniane i panele</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Panele laminowane i winylowe, deska warstwowa, jodełka, listwy i progi.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>10 — Glazura, terakota, gres</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Płytki ścienne i podłogowe, formaty wielkoformatowe, mozaiki, fugowanie i silikonowanie.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>11 — Łazienki i pomieszczenia mokre</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Izolacje podpłytkowe, brodziki liniowe, zabudowy stelaży, biały montaż i osadzenie armatury.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>12 — Przygotowanie i zabudowa pod instalacje</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Bruzdowanie, przygotowanie tras, obudowy i rewizje, odtworzenie powierzchni po pracach instalacyjnych.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>13 — Montaż stolarki wewnętrznej</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Ościeżnice regulowane, drzwi przylgowe i bezprzylgowe, systemy przesuwne, opaski.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>14 — Okna, parapety, obróbki</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Wymiana okien, montaż parapetów wewnętrznych i zewnętrznych, obróbka ościeży.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>15 — Sztukateria i detale wykończeniowe</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Listwy przysufitowe, profile oświetleniowe, lamele ścienne, cokoły i maskownice.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>16 — Schody, balustrady, poddasza</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Wykończenie schodów, montaż balustrad, zabudowa skosów, izolacja i obudowa poddaszy.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>17 — Docieplenia i elewacje</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Styropian i wełna w systemie ETICS, siatka, tynki silikonowe i mineralne, malowanie elewacji.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>18 — Tarasy, balkony, kostka brukowa</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Hydroizolacja i spadki, gres mrozoodporny, deska kompozytowa, podjazdy i opaski z kostki.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>19 — Klatki schodowe i części wspólne</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Malowanie lamperii, naprawa tynków, wymiana posadzek, prace etapowe bez zamykania budynku.</p></details>
+      <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>20 — Sprzątanie poremontowe i odbiór</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Wywóz odpadów, mycie powierzchni i stolarki, przekazanie lokalu z protokołem odbioru.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="realizacje" style="background:#F6F6F4;border-top:1px solid #E4E3DF;border-bottom:1px solid #E4E3DF;padding:clamp(72px,9vw,120px) 24px">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="g12" style="margin-bottom:clamp(40px,5vw,64px)">
+      <div style="grid-column:1/6">
+        <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:20px">Realizacje</p>
+        <h2 style="font-size:clamp(28px,3.6vw,44px)">Sześć zakończonych remontów</h2>
+      </div>
+      <div style="grid-column:7/12;display:flex;align-items:flex-end"><p style="max-width:62ch">Przy każdej realizacji podajemy metraż, zakres i liczbę dni roboczych.</p></div>
+    </div>
+    <div class="grid3">
+      <figure data-reveal><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:3/2;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&q=62&w=1100" alt="Łazienka po remoncie" style="width:100%;height:110%;object-fit:cover;will-change:transform"></div><figcaption style="margin-top:16px"><h3 style="font-size:20px">Łazienka 6 m²</h3><p style="font-size:15px;color:#8A8F96;margin-top:6px">11 dni roboczych</p></figcaption></figure>
+      <figure data-reveal data-delay="60"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:3/2;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1649083048337-4aeb6dda80bb?auto=format&fit=crop&q=62&w=1100" alt="Salon i kuchnia po wykończeniu" style="width:100%;height:110%;object-fit:cover;will-change:transform"></div><figcaption style="margin-top:16px"><h3 style="font-size:20px">Mieszkanie 58 m² pod klucz</h3><p style="font-size:15px;color:#8A8F96;margin-top:6px">42 dni robocze</p></figcaption></figure>
+      <figure data-reveal data-delay="120"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:3/2;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1604159848821-104723525eb4?auto=format&fit=crop&q=62&w=1100" alt="Wnętrze domu jednorodzinnego po wykończeniu" style="width:100%;height:110%;object-fit:cover;will-change:transform"></div><figcaption style="margin-top:16px"><h3 style="font-size:20px">Dom 142 m² od stanu deweloperskiego</h3><p style="font-size:15px;color:#8A8F96;margin-top:6px">96 dni roboczych</p></figcaption></figure>
+      <figure data-reveal><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:3/2;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1596204976717-1a9ff47f74ef?auto=format&fit=crop&q=62&w=1100" alt="Korytarz przychodni po remoncie" style="width:100%;height:110%;object-fit:cover;will-change:transform"></div><figcaption style="margin-top:16px"><h3 style="font-size:20px">Przychodnia, 4 gabinety i korytarz</h3><p style="font-size:15px;color:#8A8F96;margin-top:6px">19 dni, obiekt czynny</p></figcaption></figure>
+      <figure data-reveal data-delay="60"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:3/2;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1543525324-26e03b510586?auto=format&fit=crop&q=62&w=1100" alt="Sala lekcyjna po remoncie wakacyjnym" style="width:100%;height:110%;object-fit:cover;will-change:transform"></div><figcaption style="margin-top:16px"><h3 style="font-size:20px">Szkoła podstawowa, 6 sal</h3><p style="font-size:15px;color:#8A8F96;margin-top:6px">31 dni, przerwa wakacyjna</p></figcaption></figure>
+      <figure data-reveal data-delay="120"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:3/2;background:#FFFFFF"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1768548273807-275b0e16fff3?auto=format&fit=crop&q=62&w=1100" alt="Klatka schodowa po malowaniu i wymianie posadzki" style="width:100%;height:110%;object-fit:cover;will-change:transform"></div><figcaption style="margin-top:16px"><h3 style="font-size:20px">Klatka schodowa, 5 kondygnacji</h3><p style="font-size:15px;color:#8A8F96;margin-top:6px">14 dni roboczych</p></figcaption></figure>
+    </div>
+
+    <div data-reveal style="margin-top:clamp(56px,7vw,88px)">
+      <h3 style="font-size:20px;margin-bottom:20px">Przed i po — łazienka 6 m²</h3>
+      <div data-ba style="position:relative;overflow:hidden;border-radius:8px;aspect-ratio:3/2;background:#FFFFFF;touch-action:none;user-select:none;cursor:ew-resize">
+        <img loading="lazy" decoding="async" src="img/lazienka-po.jpg" draggable="false" alt="Łazienka po remoncie" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none">
+        <div data-ba-clip style="position:absolute;inset:0;overflow:hidden;clip-path:inset(0 50% 0 0)">
+          <img loading="lazy" decoding="async" src="img/lazienka-przed.jpg" draggable="false" alt="Ta sama łazienka przed remontem" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none">
+                    <span style="position:absolute;left:16px;top:16px;background:#101418;color:#fff;font-size:12px;letter-spacing:.18em;text-transform:uppercase;padding:6px 10px;border-radius:4px">Przed</span>
+        </div>
+        <span style="position:absolute;right:16px;top:16px;background:#FFFFFF;color:#101418;font-size:12px;letter-spacing:.18em;text-transform:uppercase;padding:6px 10px;border-radius:4px;border:1px solid #E4E3DF">Po</span>
+        <div data-ba-line style="position:absolute;top:0;bottom:0;left:50%;width:2px;display:flex;pointer-events:none"><span style="width:2px;height:100%;background:#FFFFFF;display:block;box-shadow:0 0 0 1px rgba(16,20,24,.25)"></span><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#FFFFFF;box-shadow:0 0 0 1px rgba(16,20,24,.18);display:flex;align-items:center;justify-content:center;font-size:14px;color:#101418;letter-spacing:-0.05em">◀ ▶</span></div>
+        <input type="range" min="0" max="100" step="1" value="50" id="ba-range" aria-label="Suwak porównania zdjęć przed i po remoncie" style="position:absolute;left:16px;right:16px;bottom:16px;width:calc(100% - 32px);opacity:0;height:44px;margin:0">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-label="Przerywnik" data-parallax style="position:relative;overflow:hidden;height:clamp(360px,58vh,620px);background:#F6F6F4">
+  <img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1698889670677-caac664cfce0?auto=format&fit=crop&q=62&w=1800" alt="Ekipa KoBiBud podczas prac wykończeniowych" style="position:absolute;inset:0;width:100%;height:112%;object-fit:cover;will-change:transform">
+  <div style="position:absolute;inset:0;background:rgba(16,20,24,.42)"></div>
+  <div style="position:relative;height:100%;display:flex;align-items:center;padding:0 24px">
+    <p style="max-width:1200px;margin:0 auto;width:100%;font-family:Archivo,sans-serif;font-size:clamp(24px,3.2vw,40px);font-weight:600;letter-spacing:-0.025em;color:#FFFFFF;line-height:1.2;max-width:20ch">Jedna ekipa, jeden termin, jedna odpowiedzialność za efekt.</p>
+  </div>
+</section>
+
+<section id="umowa" style="background:#F6F6F4;border-top:1px solid #E4E3DF;border-bottom:1px solid #E4E3DF;padding:clamp(72px,9vw,120px) 24px">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="g12" style="margin-bottom:clamp(40px,5vw,64px)">
+      <div style="grid-column:1/7">
+        <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:20px">Warunki</p>
+        <h2 style="font-size:clamp(28px,3.6vw,44px)">Umowa, harmonogram, gwarancja</h2>
+        <p style="margin-top:20px;max-width:62ch">Trzy dokumenty, które dostajesz przed rozpoczęciem prac i po ich zakończeniu.</p>
+      </div>
+    </div>
+    <div class="grid3">
+      <div data-reveal style="border-top:2px solid #101418;padding-top:24px"><p style="font-family:Archivo,sans-serif;font-size:14px;color:#8A8F96;font-weight:600">01</p><h3 style="font-size:20px;margin-top:12px">Pisemna umowa z zakresem i terminem</h3><p style="font-size:16px;margin-top:12px">Kosztorys pozycja po pozycji, data rozpoczęcia i zakończenia, zasady zmian w zakresie prac.</p></div>
+      <div data-reveal data-delay="60" style="border-top:2px solid #101418;padding-top:24px"><p style="font-family:Archivo,sans-serif;font-size:14px;color:#8A8F96;font-weight:600">02</p><h3 style="font-size:20px;margin-top:12px">Harmonogram z etapami płatności</h3><p style="font-size:16px;margin-top:12px">Płatność po odbiorze etapu. Raport postępu co tydzień, ze zdjęciami.</p></div>
+      <div data-reveal data-delay="120" style="border-top:2px solid #101418;padding-top:24px"><p style="font-family:Archivo,sans-serif;font-size:14px;color:#8A8F96;font-weight:600">03</p><h3 style="font-size:20px;margin-top:12px">[36]-miesięczna gwarancja na robociznę</h3><p style="font-size:16px;margin-top:12px">Liczona od protokołu odbioru. Oględziny w ciągu 5 dni roboczych od zgłoszenia.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="instytucje" style="padding:clamp(72px,9vw,120px) 24px">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="g12">
+      <div style="grid-column:1/6">
+        <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:20px">Dla instytucji i firm</p>
+        <h2 style="font-size:clamp(28px,3.6vw,44px)">Warunki realizacji</h2>
+        <p style="margin-top:20px;max-width:62ch">Szkoły, urzędy, przychodnie, biura, klatki schodowe i części wspólne.</p>
+        <div style="margin-top:32px;background:#FDF2EB;border-radius:8px;padding:28px">
+          <p style="font-size:16px;color:#101418;font-weight:500">Zapytanie ofertowe wysyłasz mailem, razem z zakresem i terminem.</p>
+          <div style="display:flex;flex-direction:column;gap:12px;margin-top:20px">
+            <a href="mailto:kontakt@kobibud.pl?subject=Zapytanie%20ofertowe%20%E2%80%94%20remont%20obiektu&amp;body=Obiekt%3A%0AAdres%3A%0AZakres%20prac%3A%0APowierzchnia%3A%0ATermin%20realizacji%3A%0AOsoba%20kontaktowa%20i%20telefon%3A" style="background:#C24E10;color:#fff;padding:14px 24px;border-radius:4px;font-weight:600;font-size:16px;transition:background .18s;display:inline-block" class="x7">Wyślij zapytanie ofertowe</a>
+            <a href="#kontakt" style="border:1px solid #E4E3DF;background:#FFFFFF;color:#101418;padding:14px 24px;border-radius:4px;font-weight:600;font-size:16px;transition:border-color .18s;display:inline-block" class="x8">Pobierz kartę firmy (PDF)</a>
+          </div>
+        </div>
+      </div>
+      <div style="grid-column:7/13">
+        <ul style="border-top:1px solid #E4E3DF">
+          <li style="display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid #E4E3DF"><span style="font-family:Archivo,sans-serif;font-weight:600;color:#101418;font-size:16px">Obiekty czynne</span><span style="font-size:16px">Prace etapowe, wydzielone strefy, brak przerwy w funkcjonowaniu placówki.</span></li>
+          <li style="display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid #E4E3DF"><span style="font-family:Archivo,sans-serif;font-weight:600;color:#101418;font-size:16px">Terminy</span><span style="font-size:16px">Wakacje, ferie, weekendy i godziny nocne. Praca poza godzinami pracy użytkownika.</span></li>
+          <li style="display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid #E4E3DF"><span style="font-family:Archivo,sans-serif;font-weight:600;color:#101418;font-size:16px">Harmonogram</span><span style="font-size:16px">Uzgadniany z użytkownikiem obiektu przed podpisaniem umowy, z terminami odbiorów częściowych.</span></li>
+          <li style="display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid #E4E3DF"><span style="font-family:Archivo,sans-serif;font-weight:600;color:#101418;font-size:16px">BHP</span><span style="font-size:16px">Szkolenia i badania pracowników, zabezpieczenie ciągów komunikacyjnych, oznakowanie stref prac.</span></li>
+          <li style="display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid #E4E3DF"><span style="font-family:Archivo,sans-serif;font-weight:600;color:#101418;font-size:16px">Rozliczenie</span><span style="font-size:16px">Faktura VAT z terminem płatności [14] dni. Kosztorys w formacie wymaganym przez zamawiającego.</span></li>
+          <li style="display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid #E4E3DF"><span style="font-family:Archivo,sans-serif;font-weight:600;color:#101418;font-size:16px">Ubezpieczenie</span><span style="font-size:16px">Polisa OC działalności na sumę [000 000] zł, kopia dołączana do dokumentacji.</span></li>
+          <li style="display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid #E4E3DF"><span style="font-family:Archivo,sans-serif;font-weight:600;color:#101418;font-size:16px">Referencje</span><span style="font-size:16px">Listy referencyjne z placówek oświatowych i podmiotów leczniczych, na życzenie z kontaktem.</span></li>
+        </ul>
+        <div data-parallax style="margin-top:40px;overflow:hidden;border-radius:8px;aspect-ratio:3/2;background:#F6F6F4"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1648475236583-2e25a6cbf3bd?auto=format&fit=crop&q=62&w=1100" alt="Wydzielona strefa prac w czynnym budynku użyteczności publicznej" style="width:100%;height:112%;object-fit:cover;will-change:transform"></div>
+        <div class="grid2" style="margin-top:32px;gap:32px">
+          <figure data-reveal><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:3/2;background:#F6F6F4"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1596204976717-1a9ff47f74ef?auto=format&fit=crop&q=62&w=900" alt="Korytarz w budynku biurowym po remoncie" style="width:100%;height:110%;object-fit:cover;will-change:transform"></div><figcaption style="margin-top:12px;font-size:14px;color:#8A8F96">Ciągi komunikacyjne — prace etapami, bez zamykania budynku</figcaption></figure>
+          <figure data-reveal data-delay="60"><div data-parallax style="overflow:hidden;border-radius:8px;aspect-ratio:3/2;background:#F6F6F4"><img loading="lazy" decoding="async" data-parallax-img src="https://images.unsplash.com/photo-1698889670677-caac664cfce0?auto=format&fit=crop&q=62&w=900" alt="Duże pomieszczenie w obiekcie użyteczności publicznej w trakcie prac" style="width:100%;height:110%;object-fit:cover;will-change:transform"></div><figcaption style="margin-top:12px;font-size:14px;color:#8A8F96">Sale i pomieszczenia biurowe — realizacja w przerwie wakacyjnej</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proces" data-parallax-bg style="position:relative;overflow:hidden;background:#FFFFFF;border-top:1px solid #E4E3DF;border-bottom:1px solid #E4E3DF;padding:clamp(72px,9vw,120px) 24px">
+  <div data-parallax-layer style="position:absolute;left:0;right:0;top:-6%;height:112%;background:#F6F6F4;will-change:transform"></div>
+  <div style="position:relative;max-width:1200px;margin:0 auto">
+    <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:20px">Jak pracujemy</p>
+    <h2 style="font-size:clamp(28px,3.6vw,44px);margin-bottom:clamp(40px,5vw,64px)">Pięć kroków od telefonu do odbioru</h2>
+    <ol style="display:grid;grid-template-columns:repeat(5,1fr);gap:32px;margin:0;padding:0;list-style:none" data-steps>
+      <li data-reveal style="border-top:2px solid #101418;padding-top:20px"><p style="font-family:Archivo,sans-serif;font-size:14px;color:#8A8F96;font-weight:600">Krok 1</p><h3 style="font-size:20px;margin-top:10px">Kontakt</h3><p style="font-size:15px;margin-top:8px">Telefon lub formularz. Odpowiadamy tego samego dnia roboczego.</p></li>
+      <li data-reveal data-delay="60" style="border-top:2px solid #101418;padding-top:20px"><p style="font-family:Archivo,sans-serif;font-size:14px;color:#8A8F96;font-weight:600">Krok 2</p><h3 style="font-size:20px;margin-top:10px">Oględziny i wycena</h3><p style="font-size:15px;margin-top:8px">Pomiar na miejscu, kosztorys w 3 dni robocze. Bezpłatnie.</p></li>
+      <li data-reveal data-delay="120" style="border-top:2px solid #101418;padding-top:20px"><p style="font-family:Archivo,sans-serif;font-size:14px;color:#8A8F96;font-weight:600">Krok 3</p><h3 style="font-size:20px;margin-top:10px">Umowa i harmonogram</h3><p style="font-size:15px;margin-top:8px">Zakres, terminy i etapy płatności na piśmie.</p></li>
+      <li data-reveal data-delay="180" style="border-top:2px solid #101418;padding-top:20px"><p style="font-family:Archivo,sans-serif;font-size:14px;color:#8A8F96;font-weight:600">Krok 4</p><h3 style="font-size:20px;margin-top:10px">Realizacja</h3><p style="font-size:15px;margin-top:8px">Raport postępu co tydzień, ze zdjęciami i stanem harmonogramu.</p></li>
+      <li data-reveal style="border-top:2px solid #101418;padding-top:20px"><p style="font-family:Archivo,sans-serif;font-size:14px;color:#8A8F96;font-weight:600">Krok 5</p><h3 style="font-size:20px;margin-top:10px">Odbiór i gwarancja</h3><p style="font-size:15px;margin-top:8px">Protokół odbioru, sprzątanie poremontowe, karta gwarancyjna.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="opinie" data-parallax-bg style="position:relative;overflow:hidden;padding:clamp(72px,9vw,120px) 24px;background:#FFFFFF">
+  <div data-parallax-layer style="position:absolute;left:0;right:0;top:-6%;height:112%;background:#FDF2EB;will-change:transform"></div>
+  <div style="position:relative;max-width:1200px;margin:0 auto">
+    <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:20px">Opinie</p>
+    <h2 style="font-size:clamp(28px,3.6vw,44px);margin-bottom:clamp(40px,5vw,64px)">Co mówią klienci</h2>
+    <div class="grid3">
+      <blockquote data-reveal style="margin:0;background:#FFFFFF;border:1px solid #E4E3DF;border-radius:8px;padding:32px"><p style="font-size:17px;color:#101418">„Termin z umowy dotrzymany co do dnia. Po zakończeniu mieszkanie było posprzątane, bez gruzu na klatce."</p><footer style="margin-top:20px;font-size:15px;color:#8A8F96">Anna K. — łazienka i kuchnia</footer></blockquote>
+      <blockquote data-reveal data-delay="60" style="margin:0;background:#FFFFFF;border:1px solid #E4E3DF;border-radius:8px;padding:32px"><p style="font-size:17px;color:#101418">„Co tydzień dostawałem raport ze zdjęciami. Wiedziałem, na jakim etapie jest budowa, mimo że mieszkam za granicą."</p><footer style="margin-top:20px;font-size:15px;color:#8A8F96">Marcin W. — dom 142 m² pod klucz</footer></blockquote>
+      <blockquote data-reveal data-delay="120" style="margin:0;background:#FFFFFF;border:1px solid #E4E3DF;border-radius:8px;padding:32px"><p style="font-size:17px;color:#101418">„Remont sal odbył się w wakacje. 1 września wszystko było gotowe i odebrane protokołem."</p><footer style="margin-top:20px;font-size:15px;color:#8A8F96">Dyrekcja szkoły podstawowej — 6 sal lekcyjnych</footer></blockquote>
+    </div>
+    <p style="margin-top:32px"><a href="[link-do-profilu-Google]" style="font-weight:600">Zobacz wszystkie opinie w profilu Google →</a></p>
+  </div>
+</section>
+
+<section id="faq" style="border-top:1px solid #E4E3DF;padding:clamp(72px,9vw,120px) 24px">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="g12">
+      <div style="grid-column:1/5">
+        <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:20px">FAQ</p>
+        <h2 style="font-size:clamp(28px,3.6vw,44px)">Pytania, które dostajemy najczęściej</h2>
+      </div>
+      <div style="grid-column:6/13">
+        <div style="border-top:1px solid #E4E3DF">
+          <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>Ile potrwa remont?</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Łazienka 5–7 m²: 10–14 dni roboczych. Mieszkanie 50–60 m² pod klucz: 6–8 tygodni. Dom 140 m²: 3–4 miesiące. Termin zakończenia wpisujemy do umowy.</p></details>
+          <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>Czy dostanę umowę?</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Tak. Pisemna umowa z zakresem prac, kosztorysem, datą rozpoczęcia i zakończenia oraz harmonogramem płatności. Podpisujemy ją przed wejściem na budowę.</p></details>
+          <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>Czy sprzątacie po sobie?</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Stanowisko pracy porządkujemy codziennie, gruz wywozimy na bieżąco. Po zakończeniu wykonujemy sprzątanie poremontowe i przekazujemy lokal gotowy do wniesienia mebli.</p></details>
+          <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>Czy da się mieszkać w trakcie remontu?</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Przy remoncie jednego pomieszczenia tak — dzielimy lokal folią i zabezpieczamy ciągi komunikacyjne. Przy remoncie całego mieszkania prace wydłużają się wtedy o około 20%.</p></details>
+          <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>Kto kupuje materiały?</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Do wyboru. Kupujemy materiały na nasze rabaty i rozliczamy fakturami zakupu albo kupuje je inwestor — wtedy przekazujemy listę z ilością i terminem dostawy.</p></details>
+          <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>Jak wygląda płatność?</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Etapami, po odbiorze każdego etapu. Nie pobieramy zaliczki w wysokości całej robocizny. Instytucje rozliczamy fakturą z terminem [14] dni.</p></details>
+          <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>Co obejmuje gwarancja?</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">[36] miesięcy na robociznę, liczone od protokołu odbioru. Zgłoszenie telefonicznie lub mailem, oględziny w ciągu 5 dni roboczych.</p></details>
+          <details data-acc style="border-bottom:1px solid #E4E3DF"><summary style="display:flex;justify-content:space-between;gap:24px;padding:20px 0;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;color:#101418"><span>Czy pracujecie w czynnych obiektach?</span><span data-acc-icon style="color:#8A8F96">+</span></summary><p style="padding:0 0 24px;max-width:62ch;font-size:16px">Tak — etapami, poza godzinami pracy placówki, w weekendy i w wakacje. Harmonogram uzgadniamy z administratorem obiektu przed podpisaniem umowy.</p></details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" style="background:#F6F6F4;border-top:1px solid #E4E3DF;padding:clamp(72px,9vw,120px) 24px">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="g12">
+      <div style="grid-column:1/8">
+        <p style="font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#B84A10;font-family:Archivo,sans-serif;font-weight:600;margin-bottom:20px">Kontakt</p>
+        <h2 style="font-size:clamp(28px,3.6vw,44px)">Umów bezpłatną wycenę</h2>
+        <p style="margin-top:20px;max-width:62ch">Odpowiadamy tego samego dnia roboczego. Oględziny umawiamy w ciągu 3 dni.</p>
+        <form id="form" style="margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:20px">
+          <label style="display:flex;flex-direction:column;gap:8px;font-size:14px;color:#101418;font-weight:500">Imię i nazwisko<input name="imie" required style="border:1px solid #E4E3DF;background:#FFFFFF;border-radius:4px;padding:13px 14px;font-size:16px"></label>
+          <label style="display:flex;flex-direction:column;gap:8px;font-size:14px;color:#101418;font-weight:500">Telefon<input name="telefon" type="tel" required style="border:1px solid #E4E3DF;background:#FFFFFF;border-radius:4px;padding:13px 14px;font-size:16px"></label>
+          <label style="display:flex;flex-direction:column;gap:8px;font-size:14px;color:#101418;font-weight:500">E-mail<input name="email" type="email" required style="border:1px solid #E4E3DF;background:#FFFFFF;border-radius:4px;padding:13px 14px;font-size:16px"></label>
+          <label style="display:flex;flex-direction:column;gap:8px;font-size:14px;color:#101418;font-weight:500">Typ obiektu<select name="typ" required style="border:1px solid #E4E3DF;background:#FFFFFF;border-radius:4px;padding:13px 14px;font-size:16px"><option value="">Wybierz</option><option>Mieszkanie</option><option>Dom</option><option>Lokal usługowy lub biuro</option><option>Obiekt publiczny</option><option>Część wspólna budynku</option></select></label>
+          <label style="display:flex;flex-direction:column;gap:8px;font-size:14px;color:#101418;font-weight:500">Zakres prac<select name="zakres" required style="border:1px solid #E4E3DF;background:#FFFFFF;border-radius:4px;padding:13px 14px;font-size:16px"><option value="">Wybierz</option><option>Remont pod klucz</option><option>Łazienka</option><option>Malowanie i gładzie</option><option>Podłogi i płytki</option><option>Elewacja lub taras</option><option>Inny</option></select></label>
+          <label style="display:flex;flex-direction:column;gap:8px;font-size:14px;color:#101418;font-weight:500">Planowany termin<input name="termin" type="month" style="border:1px solid #E4E3DF;background:#FFFFFF;border-radius:4px;padding:13px 14px;font-size:16px"></label>
+          <label style="grid-column:1/-1;display:flex;flex-direction:column;gap:8px;font-size:14px;color:#101418;font-weight:500">Opis — metraż, stan lokalu, zakres<textarea name="opis" rows="4" style="border:1px solid #E4E3DF;background:#FFFFFF;border-radius:4px;padding:13px 14px;font-size:16px;resize:vertical"></textarea></label>
+          <label style="grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#4B5058;font-weight:400"><input type="checkbox" name="rodo" required style="margin-top:4px;width:18px;height:18px;accent-color:#EA6425"><span>Wyrażam zgodę na przetwarzanie moich danych osobowych w celu przygotowania i przedstawienia wyceny. Administratorem danych jest KoBiBud, [adres]. Podanie danych jest dobrowolne, zgodę można wycofać w każdej chwili.</span></label>
+          <div style="grid-column:1/-1;display:flex;align-items:center;gap:20px;flex-wrap:wrap">
+            <button type="submit" style="background:#C24E10;color:#fff;border:0;padding:16px 28px;border-radius:4px;font-weight:600;font-size:16px;cursor:pointer;transition:background .18s" class="x9">Wyślij zapytanie</button>
+            <p id="form-msg" aria-live="polite" style="font-size:15px;color:#101418"></p>
+          </div>
+        </form>
+      </div>
+      <div style="grid-column:9/13;border-left:1px solid #E4E3DF;padding-left:32px">
+        <p style="font-size:14px;color:#8A8F96">Wolisz zadzwonić</p>
+        <a href="tel:+48000000000" style="display:block;margin-top:8px;font-family:Archivo,sans-serif;font-size:clamp(28px,3vw,36px);font-weight:700;letter-spacing:-0.03em;color:#101418">[+48 000 000 000]</a>
+        <p style="margin-top:8px;font-size:15px"><a href="mailto:kontakt@kobibud.pl">[kontakt@kobibud.pl]</a></p>
+        <div style="margin-top:36px;border-top:1px solid #E4E3DF;padding-top:24px">
+          <h3 style="font-size:20px">Zasięg</h3>
+          <p style="font-size:15px;margin-top:10px">Cały Śląsk. Dalsze lokalizacje po ustaleniu.</p>
+        </div>
+        <div style="margin-top:32px;border-top:1px solid #E4E3DF;padding-top:24px">
+          <h3 style="font-size:20px">Godziny</h3>
+          <p style="font-size:15px;margin-top:10px">Pon.–pt. 7:00–18:00<br>Sob. 9:00–14:00<br>Niedziela nieczynne</p>
+        </div>
+        <div style="margin-top:32px;border-top:1px solid #E4E3DF;padding-top:24px">
+          <h3 style="font-size:20px">Dane firmy</h3>
+          <p style="font-size:15px;margin-top:10px">KoBiBud<br>[ulica i numer], [kod pocztowy] [miejscowość]<br>NIP [000-000-00-00]</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer style="background:#FFFFFF;border-top:1px solid #E4E3DF;padding:56px 24px 120px">
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px;align-items:start">
+    <div>
+      <img loading="lazy" decoding="async" src="img/logo.png" alt="KoBiBud" style="height:48px;width:auto">
+      <p style="font-size:14px;color:#8A8F96;margin-top:16px">Remonty i wykończenia — cały Śląsk.</p>
+    </div>
+    <div><p style="font-size:14px;color:#8A8F96">KoBiBud<br>[ulica i numer]<br>[kod pocztowy] [miejscowość]</p></div>
+    <div><p style="font-size:14px;color:#8A8F96">NIP [000-000-00-00]<br>REGON [000000000]<br><a href="tel:+48000000000">[+48 000 000 000]</a></p></div>
+    <div><p style="font-size:14px;color:#8A8F96"><a href="[link-polityka-prywatnosci]">Polityka prywatności</a><br>Konsument ma prawo odstąpić od umowy zawartej poza lokalem przedsiębiorstwa w terminie 14 dni bez podania przyczyny. Wzór formularza odstąpienia przekazujemy razem z umową.</p></div>
+  </div>
+  <p style="max-width:1200px;margin:40px auto 0;font-size:13px;color:#8A8F96;border-top:1px solid #E4E3DF;padding-top:24px">© 2026 KoBiBud. Wszystkie prawa zastrzeżone.</p>
+</footer>
+
+<a class="only-m" href="tel:+48000000000" style="position:fixed;left:16px;right:16px;bottom:16px;z-index:90;background:#C24E10;color:#fff;padding:16px;border-radius:4px;font-weight:600;font-size:16px;text-align:center;justify-content:center">Zadzwoń: [+48 000 000 000]</a>
+
+</div>
+<script>(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var nav=document.getElementById('nav'),bar=document.querySelector('[data-progress]'),menu=document.getElementById('menu');
+document.querySelectorAll('[data-menu-toggle]').forEach(function(b){b.addEventListener('click',function(){var o=menu.style.display!=='flex';menu.style.display=o?'flex':'none';document.querySelectorAll('[data-menu-toggle]').forEach(function(x){x.setAttribute('aria-expanded',o)});});});
+document.querySelectorAll('[data-menu-close]').forEach(function(a){a.addEventListener('click',function(){menu.style.display='none'});});
+var reveals=[].slice.call(document.querySelectorAll('[data-reveal]'));
+if(!reduce)reveals.forEach(function(e){e.classList.add('armed')});
+function sweep(){reveals.forEach(function(e){if(e.classList.contains('is-in'))return;var r=e.getBoundingClientRect();if(r.top<innerHeight*0.9&&r.bottom>0){e.style.transitionDelay=(e.getAttribute('data-delay')||0)+'ms';e.classList.add('is-in')}})}
+setTimeout(function(){reveals.forEach(function(e){e.classList.add('is-in')})},3000);
+var counters=[].slice.call(document.querySelectorAll('[data-count]'));
+function count(el){if(el.dataset.done)return;el.dataset.done='1';var t=parseFloat(el.getAttribute('data-count')),d=parseInt(el.getAttribute('data-decimals')||'0',10),s=el.getAttribute('data-suffix')||'';function f(v){return v.toFixed(d).replace('.',',')+s}el.textContent=f(t);if(reduce)return;var t0=Date.now(),iv=setInterval(function(){var p=Math.min(1,(Date.now()-t0)/1200);el.textContent=f(t*(1-Math.pow(1-p,3)));if(p>=1)clearInterval(iv)},16)}
+function countSweep(){counters.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight*0.85&&r.bottom>0)count(e)})}
+var links=[].slice.call(document.querySelectorAll('[data-nav]'));
+var secs=links.map(function(l){return document.getElementById(l.getAttribute('data-nav'))}).filter(Boolean);
+function navSweep(){var c=null;secs.forEach(function(s){if(s.getBoundingClientRect().top<=120)c=s.id});links.forEach(function(l){var on=l.getAttribute('data-nav')===c;l.style.color=on?'#101418':'#4B5058';l.style.borderBottomColor=on?'#EA6425':'transparent'})}
+document.querySelectorAll('details[data-acc]').forEach(function(d){var s=d.querySelector('summary'),i=d.querySelector('[data-acc-icon]');if(s)s.setAttribute('aria-expanded','false');d.addEventListener('toggle',function(){if(s)s.setAttribute('aria-expanded',d.open);if(i)i.textContent=d.open?'–':'+'})});
+var items=[];
+document.querySelectorAll('[data-parallax]').forEach(function(c){var i=c.querySelector('[data-parallax-img]');if(i)items.push({box:c,layer:i})});
+document.querySelectorAll('[data-parallax-bg]').forEach(function(c){var l=c.querySelector('[data-parallax-layer]');if(l)items.push({box:c,layer:l})});
+function parallax(){if(reduce)return;var off=innerWidth<900,vh=innerHeight;items.forEach(function(i){if(off){i.layer.style.transform='none';return}var r=i.box.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var p=(r.top+r.height/2-vh/2)/(vh/2+r.height/2);i.layer.style.transform='translate3d(0,'+(Math.max(-1,Math.min(1,p))*r.height*0.05).toFixed(1)+'px,0)'})}
+function progress(){if(!bar)return;var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.transform='scaleX('+(m>0?Math.min(1,scrollY/m):0).toFixed(4)+')'}
+function navBg(){var s=scrollY>8;nav.style.background=s?'rgba(255,255,255,.82)':'#FFFFFF';nav.style.borderBottomColor=s?'#E4E3DF':'transparent';nav.style.backdropFilter=nav.style.webkitBackdropFilter=s?'blur(12px)':'none'}
+var tick=false;
+function onScroll(){if(tick)return;tick=true;requestAnimationFrame(function(){tick=false;navBg();sweep();countSweep();navSweep();parallax();progress()})}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+var ba=document.querySelector('[data-ba]');
+if(ba){var clip=ba.querySelector('[data-ba-clip]'),line=ba.querySelector('[data-ba-line]'),range=document.getElementById('ba-range'),drag=false;
+function set(p){p=Math.max(0,Math.min(100,p));clip.style.clipPath='inset(0 '+(100-p)+'% 0 0)';if(line)line.style.left=p+'%';if(range)range.value=p}
+function fromX(x){var r=ba.getBoundingClientRect();set(((x-r.left)/r.width)*100)}
+ba.addEventListener('pointerdown',function(e){e.preventDefault();drag=true;ba.setPointerCapture(e.pointerId);fromX(e.clientX)});
+ba.addEventListener('pointermove',function(e){if(drag)fromX(e.clientX)});
+ba.addEventListener('pointerup',function(){drag=false});ba.addEventListener('pointercancel',function(){drag=false});
+if(range)range.addEventListener('input',function(){set(Number(range.value))});}
+var f=document.getElementById('form');
+if(f)f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-msg').textContent='Dziękujemy. Odezwiemy się tego samego dnia roboczego.'});
+})();</script>
+</body>
+</html>
